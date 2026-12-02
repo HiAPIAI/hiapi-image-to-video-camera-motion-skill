@@ -1,6 +1,8 @@
 ---
 name: image-to-video-director
 description: Direct professional image-to-video shots from a static image or approved keyframe. Use when Codex must analyze whether a still can support camera motion, design 推拉摇移、升降、环绕、跟拍、跟随、甩镜、微距滑动 or other cinematic movement, animate portraits or environments, create product showcase videos, write model-ready I2V prompts, route a shot to an available video model or camera-control tool, generate the clip when an authorized tool exists, or review and repair distorted I2V results. Covers source-image feasibility, cinematography, motion hierarchy, identity and product preservation, prompt compilation, model adaptation, generation settings, and visual QA for photographers, designers, and AI video creators.
+metadata:
+  version: 1.0.0
 ---
 
 # Image-to-Video Director
